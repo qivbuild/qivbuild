@@ -14,5 +14,25 @@ Building Construction | House Construction | Exterior Design | Tile Fixing
 - Front Elevation Fixing - Rs 250 / sft
 
 ### Why Qivbuild?
-Design se lekar Construction tak ek hi team.
-Quality kaam, saaf suthra kaam, waqt pe kaam.
+One team from Design to Construction.
+Quality work, clean work, on-time work.
+
+---
+
+## 🔥 New Project - December 2026
+
+### 10 Marla House Construction - DHA Phase 8 Lahore
+
+We have started construction of a 10 Marla house in DHA Phase 8 Lahore.
+
+**Work Includes:**
+- Grey Structure + Finishing
+- Modern Front Elevation Design
+- Imported Tiles + Sanitary Fitting
+- Complete Turnkey Solution
+
+**Status:** Work in Progress
+**Location:** DHA Phase 8, Lahore
+
+📞 For your house construction, contact us: 03430107773
+🌐 More details: https://qivbuild.site
