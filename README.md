@@ -1,16 +1,18 @@
-## Hi there 👋
+# Qivbuild - Building Consultant | DHA Phase 8 Lahore
 
-<!--
-**qivbuild/qivbuild** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Construction | House Construction | Exterior Design | Tile Fixing
 
-Here are some ideas to get you started:
+📞 03430107773
+🌐 https://qivbuild.site
+📍 DHA Phase 8 Lahore, 54000 Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Our Services
+- Complete House Construction
+- Front Elevation Design
+- Floor Tile Fixing - Rs 180 / sft
+- Wall Tile Fixing - Rs 220 / sft
+- Front Elevation Fixing - Rs 250 / sft
+
+### Why Qivbuild?
+Design se lekar Construction tak ek hi team.
+Quality kaam, saaf suthra kaam, waqt pe kaam.
